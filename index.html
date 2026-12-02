@@ -926,38 +926,6 @@
     renderCardsMarquee();
     renderTestimonialRow("testimonials-row-1", testimonialsRow1, false);
     renderTestimonialRow("testimonials-row-2", testimonialsRow2, true);
-
-    const basicBtn = document.getElementById("comprar-basico-btn");
-    const upsellModal = document.getElementById("upsell-modal");
-    const upsellClose = document.getElementById("upsell-close-btn");
-
-    function openUpsellModal(e) {
-      if (e) e.preventDefault();
-      if (!upsellModal) return;
-      upsellModal.classList.add("is-open");
-      upsellModal.setAttribute("aria-hidden", "false");
-      document.body.style.overflow = "hidden";
-    }
-
-    function closeUpsellModal() {
-      if (!upsellModal) return;
-      upsellModal.classList.remove("is-open");
-      upsellModal.setAttribute("aria-hidden", "true");
-      document.body.style.overflow = "";
-    }
-
-    if (basicBtn) basicBtn.addEventListener("click", openUpsellModal);
-    if (upsellClose) upsellClose.addEventListener("click", closeUpsellModal);
-    if (upsellModal) {
-      upsellModal.addEventListener("click", (e) => {
-        if (e.target === upsellModal) closeUpsellModal();
-      });
-    }
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && upsellModal && upsellModal.classList.contains("is-open")) {
-        closeUpsellModal();
-      }
-    });
   </script>
 
   <!-- ==================== POPUP DE DESCONTO · PLANO COMPLETO R$ 14,90 ==================== -->
@@ -1166,5 +1134,41 @@
       </a>
     </div>
   </div>
+
+  <script>
+    (function () {
+      const basicBtn = document.getElementById("comprar-basico-btn");
+      const upsellModal = document.getElementById("upsell-modal");
+      const upsellClose = document.getElementById("upsell-close-btn");
+
+      function openUpsellModal(e) {
+        if (e) e.preventDefault();
+        if (!upsellModal) return;
+        upsellModal.classList.add("is-open");
+        upsellModal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeUpsellModal() {
+        if (!upsellModal) return;
+        upsellModal.classList.remove("is-open");
+        upsellModal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      }
+
+      if (basicBtn) basicBtn.addEventListener("click", openUpsellModal);
+      if (upsellClose) upsellClose.addEventListener("click", closeUpsellModal);
+      if (upsellModal) {
+        upsellModal.addEventListener("click", function (e) {
+          if (e.target === upsellModal) closeUpsellModal();
+        });
+      }
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && upsellModal && upsellModal.classList.contains("is-open")) {
+          closeUpsellModal();
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
