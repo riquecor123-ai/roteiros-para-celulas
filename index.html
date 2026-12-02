@@ -926,6 +926,245 @@
     renderCardsMarquee();
     renderTestimonialRow("testimonials-row-1", testimonialsRow1, false);
     renderTestimonialRow("testimonials-row-2", testimonialsRow2, true);
+
+    const basicBtn = document.getElementById("comprar-basico-btn");
+    const upsellModal = document.getElementById("upsell-modal");
+    const upsellClose = document.getElementById("upsell-close-btn");
+
+    function openUpsellModal(e) {
+      if (e) e.preventDefault();
+      if (!upsellModal) return;
+      upsellModal.classList.add("is-open");
+      upsellModal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeUpsellModal() {
+      if (!upsellModal) return;
+      upsellModal.classList.remove("is-open");
+      upsellModal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+
+    if (basicBtn) basicBtn.addEventListener("click", openUpsellModal);
+    if (upsellClose) upsellClose.addEventListener("click", closeUpsellModal);
+    if (upsellModal) {
+      upsellModal.addEventListener("click", (e) => {
+        if (e.target === upsellModal) closeUpsellModal();
+      });
+    }
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && upsellModal && upsellModal.classList.contains("is-open")) {
+        closeUpsellModal();
+      }
+    });
   </script>
+
+  <!-- ==================== POPUP DE DESCONTO · PLANO COMPLETO R$ 14,90 ==================== -->
+  <style>
+    .upsell-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(8, 22, 17, 0.82);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .upsell-backdrop.is-open {
+      display: flex;
+    }
+    .upsell-box {
+      position: relative;
+      width: 100%;
+      max-width: 460px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: linear-gradient(180deg, #183D30 0%, #102D23 100%);
+      border: 2px solid #C6A36A;
+      border-radius: 24px;
+      padding: 28px 22px 22px;
+      color: #FFFFFF;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 4px rgba(198, 163, 106, 0.18);
+    }
+    .upsell-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #E7C98D;
+      font-size: 18px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+    .upsell-close:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+    .upsell-badge {
+      display: inline-block;
+      background: #E7C98D;
+      color: #102D23;
+      font-weight: 900;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .upsell-title {
+      font-weight: 900;
+      font-size: 1.4rem;
+      line-height: 1.2;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+    }
+    .upsell-title span {
+      color: #E7C98D;
+    }
+    .upsell-desc {
+      font-size: 0.88rem;
+      color: #DCEFE1;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+    .upsell-list {
+      text-align: left;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(198, 163, 106, 0.3);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 0.82rem;
+      color: #F5E7CB;
+      font-weight: 600;
+    }
+    .upsell-list li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .upsell-list .ck {
+      color: #86EFAC;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .upsell-price-wrap {
+      margin-bottom: 16px;
+    }
+    .upsell-old-price {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.6);
+      text-decoration: line-through;
+      margin-right: 6px;
+    }
+    .upsell-off {
+      display: inline-block;
+      background: rgba(198, 163, 106, 0.22);
+      color: #E7C98D;
+      border: 1px solid rgba(198, 163, 106, 0.4);
+      font-size: 10px;
+      font-weight: 900;
+      padding: 2px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .upsell-new-price {
+      font-weight: 900;
+      font-size: 2.75rem;
+      line-height: 1.05;
+      color: #FFFFFF;
+      margin-top: 4px;
+    }
+    .upsell-new-price small {
+      font-size: 1.65rem;
+    }
+    .upsell-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: 999px;
+      background: #16834B;
+      color: #FFFFFF;
+      font-weight: 900;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      border-bottom: 4px solid #0E5A33;
+      box-shadow: 0 6px 24px rgba(22, 131, 75, 0.45);
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+    .upsell-cta:hover {
+      background: #126E3E;
+      transform: translateY(-1px);
+    }
+    .upsell-decline {
+      display: inline-block;
+      margin-top: 14px;
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.7);
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    .upsell-decline:hover {
+      color: #FFFFFF;
+    }
+  </style>
+
+  <div id="upsell-modal" class="upsell-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="upsell-modal-title">
+    <div class="upsell-box">
+      <button type="button" id="upsell-close-btn" class="upsell-close" aria-label="Fechar oferta">✕</button>
+      <span class="upsell-badge">⚡ Desconto Exclusivo Liberado</span>
+      <h3 id="upsell-modal-title" class="upsell-title font-display">
+        Espere! Leve o <span>Plano Completo</span> com desconto especial
+      </h3>
+      <p class="upsell-desc">
+        Por apenas <strong>R$ 4,90 a mais</strong> que o Básico, você desbloqueia todos os 3 bônus exclusivos e futuras atualizações gratuitas!
+      </p>
+
+      <ul class="upsell-list">
+        <li><span class="ck">✓</span><span>+365 atividades e 52 roteiros semanais</span></li>
+        <li><span class="ck">✓</span><span>Planejador Anual do Líder de Célula</span></li>
+        <li><span class="ck">✓</span><span>+100 Palavras e Reflexões Bíblicas de 5 Minutos</span></li>
+        <li><span class="ck">✓</span><span>+100 Mensagens Prontas para WhatsApp da Célula</span></li>
+        <li><span class="ck">✓</span><span>Futuras atualizações gratuitas</span></li>
+      </ul>
+
+      <div class="upsell-price-wrap">
+        <div>
+          <span class="upsell-old-price">De R$ 19,90</span>
+          <span class="upsell-off">R$ 5,00 OFF</span>
+        </div>
+        <div class="upsell-new-price font-display">R$ 14<small>,90</small></div>
+        <div style="font-size:0.75rem;color:#F5E7CB;margin-top:2px;">(pagamento único · acesso imediato)</div>
+      </div>
+
+      <a id="comprar-upsell-1490-btn" href="#checkout-completo-1490" class="upsell-cta btn-pulse font-display">
+        QUERO O PLANO COMPLETO POR R$ 14,90
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+
+      <a id="continuar-basico-btn" href="#checkout-basico" class="upsell-decline">
+        Não, obrigado. Quero continuar apenas com o Plano Básico por R$ 10,00
+      </a>
+    </div>
+  </div>
 </body>
 </html>
