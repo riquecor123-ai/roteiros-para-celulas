@@ -255,108 +255,50 @@
         </p>
       </div>
 
-      <!-- Grade compacta: 2 colunas no mobile, 3 colunas no desktop -->
-      <div class="themes-grid mb-5">
-        <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
-          <div class="flex items-center justify-center overflow-hidden bg-white" style="aspect-ratio: 4 / 3;">
-            <picture style="display:contents"><img
-              src="assets/app-tema-01-quebragelos.webp"
-              alt="Quebra-gelos"
-              width="440"
-              height="440"
-              loading="lazy" fetchpriority="low"
-              decoding="async"
-              style="object-fit:cover;" class="w-full h-full select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
-            /></picture>
-          </div>
-          <div class="bg-[#102D23] px-3 py-2 text-center border-t border-white/10">
-            <h3 class="font-display font-extrabold text-xs sm:text-sm text-white leading-snug">Quebra-gelos</h3>
-          </div>
+      <!-- Grade com os 10 cards reais do app: 2 colunas no mobile, 5 colunas no desktop -->
+      <style>
+        .app-cats-grid {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 0.75rem;
+        }
+        @media (min-width: 48rem) {
+          .app-cats-grid {
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 0.875rem;
+          }
+        }
+      </style>
+      <div class="app-cats-grid mb-6">
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white transition-transform duration-300 hover:scale-[1.02]">
+          <img src="assets/app-cat-01.webp" alt="Quebra-gelos — 60 disponíveis" loading="lazy" decoding="async" class="w-full h-auto block select-none pointer-events-none" />
         </div>
-
-        <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
-          <div class="flex items-center justify-center overflow-hidden bg-white" style="aspect-ratio: 4 / 3;">
-            <picture style="display:contents"><img
-              src="assets/app-tema-02-integracao.webp"
-              alt="Integração"
-              width="440"
-              height="440"
-              loading="lazy" fetchpriority="low"
-              decoding="async"
-              style="object-fit:cover;" class="w-full h-full select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
-            /></picture>
-          </div>
-          <div class="bg-[#102D23] px-3 py-2 text-center border-t border-white/10">
-            <h3 class="font-display font-extrabold text-xs sm:text-sm text-white leading-snug">Integração</h3>
-          </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white transition-transform duration-300 hover:scale-[1.02]">
+          <img src="assets/app-cat-02.webp" alt="Atividades de integração — 40 disponíveis" loading="lazy" decoding="async" class="w-full h-auto block select-none pointer-events-none" />
         </div>
-
-        <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
-          <div class="flex items-center justify-center overflow-hidden bg-white" style="aspect-ratio: 4 / 3;">
-            <picture style="display:contents"><img
-              src="assets/app-tema-03-descontracao.webp"
-              alt="Descontração"
-              width="440"
-              height="440"
-              loading="lazy" fetchpriority="low"
-              decoding="async"
-              style="object-fit:cover;" class="w-full h-full select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
-            /></picture>
-          </div>
-          <div class="bg-[#102D23] px-3 py-2 text-center border-t border-white/10">
-            <h3 class="font-display font-extrabold text-xs sm:text-sm text-white leading-snug">Descontração</h3>
-          </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white transition-transform duration-300 hover:scale-[1.02]">
+          <img src="assets/app-cat-03.webp" alt="Atividades de descontração — 40 disponíveis" loading="lazy" decoding="async" class="w-full h-auto block select-none pointer-events-none" />
         </div>
-
-        <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
-          <div class="flex items-center justify-center overflow-hidden bg-white" style="aspect-ratio: 4 / 3;">
-            <picture style="display:contents"><img
-              src="assets/app-tema-04-biblicas.webp"
-              alt="Atividades bíblicas"
-              width="440"
-              height="440"
-              loading="lazy" fetchpriority="low"
-              decoding="async"
-              style="object-fit:cover;" class="w-full h-full select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
-            /></picture>
-          </div>
-          <div class="bg-[#102D23] px-3 py-2 text-center border-t border-white/10">
-            <h3 class="font-display font-extrabold text-xs sm:text-sm text-white leading-snug">Atividades bíblicas</h3>
-          </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white transition-transform duration-300 hover:scale-[1.02]">
+          <img src="assets/app-cat-04.webp" alt="Atividades bíblicas — 40 disponíveis" loading="lazy" decoding="async" class="w-full h-auto block select-none pointer-events-none" />
         </div>
-
-        <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
-          <div class="flex items-center justify-center overflow-hidden bg-white" style="aspect-ratio: 4 / 3;">
-            <picture style="display:contents"><img
-              src="assets/app-tema-05-fe.webp"
-              alt="Fé e propósito"
-              width="440"
-              height="440"
-              loading="lazy" fetchpriority="low"
-              decoding="async"
-              style="object-fit:cover;" class="w-full h-full select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
-            /></picture>
-          </div>
-          <div class="bg-[#102D23] px-3 py-2 text-center border-t border-white/10">
-            <h3 class="font-display font-extrabold text-xs sm:text-sm text-white leading-snug">Fé e propósito</h3>
-          </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white transition-transform duration-300 hover:scale-[1.02]">
+          <img src="assets/app-cat-05.webp" alt="Atividades de fé e propósito — 30 disponíveis" loading="lazy" decoding="async" class="w-full h-auto block select-none pointer-events-none" />
         </div>
-
-        <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
-          <div class="flex items-center justify-center overflow-hidden bg-white" style="aspect-ratio: 4 / 3;">
-            <picture style="display:contents"><img
-              src="assets/app-tema-06-reflexao.webp"
-              alt="Reflexão"
-              width="440"
-              height="440"
-              loading="lazy" fetchpriority="low"
-              decoding="async"
-              style="object-fit:cover;" class="w-full h-full select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
-            /></picture>
-          </div>
-          <div class="bg-[#102D23] px-3 py-2 text-center border-t border-white/10">
-            <h3 class="font-display font-extrabold text-xs sm:text-sm text-white leading-snug">Reflexão</h3>
-          </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white transition-transform duration-300 hover:scale-[1.02]">
+          <img src="assets/app-cat-06.webp" alt="Atividades de reflexão — 30 disponíveis" loading="lazy" decoding="async" class="w-full h-auto block select-none pointer-events-none" />
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white transition-transform duration-300 hover:scale-[1.02]">
+          <img src="assets/app-cat-07.webp" alt="Atividades de comunhão — 25 disponíveis" loading="lazy" decoding="async" class="w-full h-auto block select-none pointer-events-none" />
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white transition-transform duration-300 hover:scale-[1.02]">
+          <img src="assets/app-cat-08.webp" alt="Jogos e desafios — 30 disponíveis" loading="lazy" decoding="async" class="w-full h-auto block select-none pointer-events-none" />
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white transition-transform duration-300 hover:scale-[1.02]">
+          <img src="assets/app-cat-09.webp" alt="Encontros especiais — 18 disponíveis" loading="lazy" decoding="async" class="w-full h-auto block select-none pointer-events-none" />
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg bg-white transition-transform duration-300 hover:scale-[1.02]">
+          <img src="assets/app-cat-10.webp" alt="Roteiros completos — 52 disponíveis" loading="lazy" decoding="async" class="w-full h-auto block select-none pointer-events-none" />
         </div>
       </div>
 
@@ -375,14 +317,6 @@
           <div class="flex flex-wrap items-center gap-2">
             <span class="text-xs sm:text-sm font-bold text-white leading-snug">Planejador Anual, 100 Reflexões Bíblicas e 100 Mensagens para WhatsApp</span>
             <span class="bg-[#E7C98D] text-[#102D23] font-display font-black text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full">BÔNUS DO PLANO COMPLETO</span>
-          </div>
-        </div>
-        <div class="border-t border-white/10 pt-4 px-3.5">
-          <div class="flex flex-wrap items-center justify-center gap-1.5">
-            <span class="bg-white/5 border border-white/10 text-slate-200 text-[11px] sm:text-xs font-semibold px-2.5 py-1 rounded-full">Comunhão</span>
-            <span class="bg-white/5 border border-white/10 text-slate-200 text-[11px] sm:text-xs font-semibold px-2.5 py-1 rounded-full">Jogos e desafios</span>
-            <span class="bg-white/5 border border-white/10 text-slate-200 text-[11px] sm:text-xs font-semibold px-2.5 py-1 rounded-full">Encontros especiais</span>
-            <span class="bg-white/5 border border-white/10 text-slate-200 text-[11px] sm:text-xs font-semibold px-2.5 py-1 rounded-full">Roteiros completos (52, um para cada semana do ano)</span>
           </div>
         </div>
       </div>
