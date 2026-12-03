@@ -333,8 +333,13 @@
         </p>
       </div>
 
-      <div id="cards-marquee-section" class="relative w-full overflow-hidden flex items-center justify-start py-4 mask-fade-edges">
-        <div id="cards-marquee-track" class="flex w-max"></div>
+      <div id="cards-marquee-section" class="flex flex-col gap-6">
+        <div class="relative w-full overflow-hidden flex items-center justify-start py-2 mask-fade-edges">
+          <div id="cards-marquee-track" class="flex w-max"></div>
+        </div>
+        <div class="relative w-full overflow-hidden flex items-center justify-start py-2 mask-fade-edges">
+          <div id="cards-marquee-track-2" class="flex w-max"></div>
+        </div>
       </div>
     </div>
   </section>
@@ -828,11 +833,11 @@
       { id: 9, title: "Tela do App 09 — Bônus 3: +100 Mensagens WhatsApp", img: "assets/app-carrossel-09.webp", w: 640, h: 760 }
     ];
 
-    function renderCardsMarquee() {
-      const track = document.getElementById("cards-marquee-track");
+    function renderCardsMarqueeRow(elId, cards, reverse) {
+      const track = document.getElementById(elId);
       if (!track || track.dataset.ready) return;
       track.dataset.ready = "1";
-      const groupHtml = sampleCards.map(c => `
+      const groupHtml = cards.map(c => `
         <div class="flex-shrink-0 w-[260px] sm:w-[320px] md:w-[360px]">
           <img
             src="${c.img}"
@@ -852,7 +857,13 @@
       `;
       requestAnimationFrame(() => {
         track.classList.add("animate-marquee");
+        if (reverse) track.classList.add("direction-reverse");
       });
+    }
+
+    function renderCardsMarquee() {
+      renderCardsMarqueeRow("cards-marquee-track", sampleCards, false);
+      renderCardsMarqueeRow("cards-marquee-track-2", [...sampleCards.slice(4), ...sampleCards.slice(0, 4)], true);
     }
 
     const faqs = [
