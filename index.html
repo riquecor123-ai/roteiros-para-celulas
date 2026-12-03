@@ -861,9 +861,22 @@
       });
     }
 
+    const sampleCardsRow2 = [
+      { id: 10, title: "Exemplo de Atividade 01 — Acervo do Líder", img: "assets/app-carrossel-10.webp", w: 640, h: 800 },
+      { id: 11, title: "Exemplo de Atividade 02 — Acervo do Líder", img: "assets/app-carrossel-11.webp", w: 640, h: 800 },
+      { id: 12, title: "Exemplo de Atividade 03 — Acervo do Líder", img: "assets/app-carrossel-12.webp", w: 640, h: 800 },
+      { id: 13, title: "Exemplo de Atividade 04 — Acervo do Líder", img: "assets/app-carrossel-13.webp", w: 640, h: 800 },
+      { id: 14, title: "Exemplo de Atividade 05 — Acervo do Líder", img: "assets/app-carrossel-14.webp", w: 640, h: 800 },
+      { id: 15, title: "Exemplo de Atividade 06 — Acervo do Líder", img: "assets/app-carrossel-15.webp", w: 640, h: 800 },
+      { id: 16, title: "Exemplo de Atividade 07 — Acervo do Líder", img: "assets/app-carrossel-16.webp", w: 640, h: 800 },
+      { id: 17, title: "Exemplo de Atividade 08 — Acervo do Líder", img: "assets/app-carrossel-17.webp", w: 640, h: 800 },
+      { id: 18, title: "Exemplo de Atividade 09 — Acervo do Líder", img: "assets/app-carrossel-18.webp", w: 640, h: 800 },
+      { id: 19, title: "Exemplo de Atividade 10 — Acervo do Líder", img: "assets/app-carrossel-19.webp", w: 640, h: 800 }
+    ];
+
     function renderCardsMarquee() {
       renderCardsMarqueeRow("cards-marquee-track", sampleCards, false);
-      renderCardsMarqueeRow("cards-marquee-track-2", [...sampleCards.slice(4), ...sampleCards.slice(0, 4)], true);
+      renderCardsMarqueeRow("cards-marquee-track-2", sampleCardsRow2, true);
     }
 
     const faqs = [
