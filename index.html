@@ -258,7 +258,7 @@
       <!-- Grade compacta: 2 colunas no mobile, 3 colunas no desktop -->
       <div class="themes-grid mb-5">
         <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
-          <div class="flex items-center justify-center p-3 bg-white" style="aspect-ratio: 4 / 3;">
+          <div class="flex items-center justify-center overflow-hidden bg-white" style="aspect-ratio: 4 / 3;">
             <picture style="display:contents"><img
               src="assets/app-tema-01-quebragelos.webp"
               alt="Quebra-gelos"
@@ -266,7 +266,7 @@
               height="440"
               loading="lazy" fetchpriority="low"
               decoding="async"
-              class="w-full h-full object-contain select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
+              style="object-fit:cover;" class="w-full h-full select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
             /></picture>
           </div>
           <div class="bg-[#102D23] px-3 py-2 text-center border-t border-white/10">
@@ -275,7 +275,7 @@
         </div>
 
         <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
-          <div class="flex items-center justify-center p-3 bg-white" style="aspect-ratio: 4 / 3;">
+          <div class="flex items-center justify-center overflow-hidden bg-white" style="aspect-ratio: 4 / 3;">
             <picture style="display:contents"><img
               src="assets/app-tema-02-integracao.webp"
               alt="Integração"
@@ -283,7 +283,7 @@
               height="440"
               loading="lazy" fetchpriority="low"
               decoding="async"
-              class="w-full h-full object-contain select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
+              style="object-fit:cover;" class="w-full h-full select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
             /></picture>
           </div>
           <div class="bg-[#102D23] px-3 py-2 text-center border-t border-white/10">
@@ -292,7 +292,7 @@
         </div>
 
         <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
-          <div class="flex items-center justify-center p-3 bg-white" style="aspect-ratio: 4 / 3;">
+          <div class="flex items-center justify-center overflow-hidden bg-white" style="aspect-ratio: 4 / 3;">
             <picture style="display:contents"><img
               src="assets/app-tema-03-descontracao.webp"
               alt="Descontração"
@@ -300,7 +300,7 @@
               height="440"
               loading="lazy" fetchpriority="low"
               decoding="async"
-              class="w-full h-full object-contain select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
+              style="object-fit:cover;" class="w-full h-full select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
             /></picture>
           </div>
           <div class="bg-[#102D23] px-3 py-2 text-center border-t border-white/10">
@@ -309,7 +309,7 @@
         </div>
 
         <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
-          <div class="flex items-center justify-center p-3 bg-white" style="aspect-ratio: 4 / 3;">
+          <div class="flex items-center justify-center overflow-hidden bg-white" style="aspect-ratio: 4 / 3;">
             <picture style="display:contents"><img
               src="assets/app-tema-04-biblicas.webp"
               alt="Atividades bíblicas"
@@ -317,7 +317,7 @@
               height="440"
               loading="lazy" fetchpriority="low"
               decoding="async"
-              class="w-full h-full object-contain select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
+              style="object-fit:cover;" class="w-full h-full select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
             /></picture>
           </div>
           <div class="bg-[#102D23] px-3 py-2 text-center border-t border-white/10">
@@ -326,7 +326,7 @@
         </div>
 
         <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
-          <div class="flex items-center justify-center p-3 bg-white" style="aspect-ratio: 4 / 3;">
+          <div class="flex items-center justify-center overflow-hidden bg-white" style="aspect-ratio: 4 / 3;">
             <picture style="display:contents"><img
               src="assets/app-tema-05-fe.webp"
               alt="Fé e propósito"
@@ -334,7 +334,7 @@
               height="440"
               loading="lazy" fetchpriority="low"
               decoding="async"
-              class="w-full h-full object-contain select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
+              style="object-fit:cover;" class="w-full h-full select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
             /></picture>
           </div>
           <div class="bg-[#102D23] px-3 py-2 text-center border-t border-white/10">
@@ -343,7 +343,7 @@
         </div>
 
         <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
-          <div class="flex items-center justify-center p-3 bg-white" style="aspect-ratio: 4 / 3;">
+          <div class="flex items-center justify-center overflow-hidden bg-white" style="aspect-ratio: 4 / 3;">
             <picture style="display:contents"><img
               src="assets/app-tema-06-reflexao.webp"
               alt="Reflexão"
@@ -351,7 +351,7 @@
               height="440"
               loading="lazy" fetchpriority="low"
               decoding="async"
-              class="w-full h-full object-contain select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
+              style="object-fit:cover;" class="w-full h-full select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
             /></picture>
           </div>
           <div class="bg-[#102D23] px-3 py-2 text-center border-t border-white/10">
@@ -801,15 +801,15 @@
 
   <script>
     const sampleCards = [
-      { id: 1, title: "Tela do App 01 — Tela Inicial do Acervo do Líder", img: "assets/app-carrossel-01.webp", w: 720, h: 720 },
-      { id: 2, title: "Tela do App 02 — 10 Categorias Organizadas", img: "assets/app-carrossel-02.webp", w: 720, h: 720 },
-      { id: 3, title: "Tela do App 03 — Quebra-gelos (60 opções)", img: "assets/app-carrossel-03.webp", w: 720, h: 720 },
-      { id: 4, title: "Tela do App 04 — Atividade Passo a Passo", img: "assets/app-carrossel-04.webp", w: 720, h: 720 },
-      { id: 5, title: "Tela do App 05 — 52 Roteiros Completos", img: "assets/app-carrossel-05.webp", w: 720, h: 720 },
-      { id: 6, title: "Tela do App 06 — Roteiro Semanal Aberto", img: "assets/app-carrossel-06.webp", w: 720, h: 720 },
-      { id: 7, title: "Tela do App 07 — Bônus 1: Planejador Anual", img: "assets/app-carrossel-07.webp", w: 720, h: 720 },
-      { id: 8, title: "Tela do App 08 — Bônus 2: +100 Reflexões de 5 Min", img: "assets/app-carrossel-08.webp", w: 720, h: 720 },
-      { id: 9, title: "Tela do App 09 — Bônus 3: +100 Mensagens WhatsApp", img: "assets/app-carrossel-09.webp", w: 720, h: 720 }
+      { id: 1, title: "Tela do App 01 — Tela Inicial do Acervo do Líder", img: "assets/app-carrossel-01.webp", w: 640, h: 760 },
+      { id: 2, title: "Tela do App 02 — 10 Categorias Organizadas", img: "assets/app-carrossel-02.webp", w: 640, h: 760 },
+      { id: 3, title: "Tela do App 03 — Quebra-gelos (60 opções)", img: "assets/app-carrossel-03.webp", w: 640, h: 760 },
+      { id: 4, title: "Tela do App 04 — Atividade Passo a Passo", img: "assets/app-carrossel-04.webp", w: 640, h: 760 },
+      { id: 5, title: "Tela do App 05 — 52 Roteiros Completos", img: "assets/app-carrossel-05.webp", w: 640, h: 760 },
+      { id: 6, title: "Tela do App 06 — Roteiro Semanal Aberto", img: "assets/app-carrossel-06.webp", w: 640, h: 760 },
+      { id: 7, title: "Tela do App 07 — Bônus 1: Planejador Anual", img: "assets/app-carrossel-07.webp", w: 640, h: 760 },
+      { id: 8, title: "Tela do App 08 — Bônus 2: +100 Reflexões de 5 Min", img: "assets/app-carrossel-08.webp", w: 640, h: 760 },
+      { id: 9, title: "Tela do App 09 — Bônus 3: +100 Mensagens WhatsApp", img: "assets/app-carrossel-09.webp", w: 640, h: 760 }
     ];
 
     function renderCardsMarquee() {
