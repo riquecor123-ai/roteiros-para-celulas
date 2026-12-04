@@ -1206,5 +1206,110 @@
       });
     })();
   </script>
+
+  <!-- ==================== NOTIFICAÇÃO DE COMPRA ==================== -->
+  <style>
+    .sale-toast {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 9990;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #FFFFFF;
+      border: 1px solid rgba(27, 94, 67, 0.14);
+      border-radius: 14px;
+      padding: 10px 14px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+      max-width: calc(100vw - 32px);
+      opacity: 0;
+      transform: translateY(-12px);
+      pointer-events: none;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+    .sale-toast.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .sale-toast-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(22, 198, 79, 0.12);
+      color: #16C64F;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .sale-toast-name {
+      font-size: 13px;
+      font-weight: 800;
+      color: #1B5E43;
+      line-height: 1.2;
+    }
+    .sale-toast-text {
+      font-size: 12px;
+      font-weight: 500;
+      color: #64748B;
+      line-height: 1.3;
+      margin-top: 1px;
+    }
+    .sale-toast-plan {
+      color: #12A842;
+      font-weight: 700;
+    }
+  </style>
+
+  <div id="sale-toast" class="sale-toast" aria-live="polite" aria-atomic="true">
+    <div class="sale-toast-icon" aria-hidden="true">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+    </div>
+    <div>
+      <div id="sale-toast-name" class="sale-toast-name">Mariana Alves</div>
+      <div class="sale-toast-text">adquiriu o <span id="sale-toast-plan" class="sale-toast-plan">Plano Completo</span></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const buyers = [
+        { name: "Mariana Alves", plan: "Plano Completo" },
+        { name: "Lucas Ferreira", plan: "Plano Completo" },
+        { name: "Camila Souza", plan: "Plano Completo" },
+        { name: "Rafael Oliveira", plan: "Plano Básico" },
+        { name: "Juliana Santos", plan: "Plano Completo" },
+        { name: "Gabriel Costa", plan: "Plano Completo" },
+        { name: "Priscila Lima", plan: "Plano Completo" },
+        { name: "Thiago Rocha", plan: "Plano Completo" },
+        { name: "Beatriz Mendes", plan: "Plano Básico" },
+        { name: "Daniel Pereira", plan: "Plano Completo" }
+      ];
+      const toast = document.getElementById("sale-toast");
+      const nameEl = document.getElementById("sale-toast-name");
+      const planEl = document.getElementById("sale-toast-plan");
+      if (!toast || !nameEl || !planEl) return;
+
+      let idx = 0;
+      function showNext() {
+        const modal = document.getElementById("upsell-modal");
+        if (modal && modal.classList.contains("is-open")) {
+          setTimeout(showNext, 8000);
+          return;
+        }
+        const item = buyers[idx % buyers.length];
+        idx++;
+        nameEl.textContent = item.name;
+        planEl.textContent = item.plan;
+        toast.classList.add("is-visible");
+        setTimeout(() => {
+          toast.classList.remove("is-visible");
+          setTimeout(showNext, 10000);
+        }, 4200);
+      }
+      setTimeout(showNext, 5000);
+    })();
+  </script>
 </body>
 </html>
