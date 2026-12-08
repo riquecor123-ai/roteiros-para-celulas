@@ -21,24 +21,25 @@
     @font-face { font-family:'Poppins'; font-style:normal; font-weight:900; font-display:swap; src:url(assets/fonts/poppins-900-latin.woff2) format('woff2'); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 
     :root {
-      --green-dark: #144733;
-      --green-deep: #1B5E43;
-      --green-mid: #247353;
+      --green-dark: #1f3b2d;
+      --green-deep: #1f3b2d;
+      --green-mid: #2c4f3d;
+      --olive: #6b7240;
       --cta: #16C64F;
       --cta-hover: #12A842;
       --cta-border: #0E8434;
-      --gold: #E7C98D;
-      --gold-soft: #F5E7CB;
-      --cream: #F5F3ED;
-      --ink: #17251E;
-      --muted: #52635A;
+      --gold: #d8c9a8;
+      --gold-soft: #f7f3e8;
+      --cream: #f7f3e8;
+      --ink: #1f3b2d;
+      --muted: #4b5d52;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Poppins', ui-sans-serif, system-ui, -apple-system, sans-serif;
-      background: #FFFFFF;
+      background: var(--cream);
       color: var(--ink);
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
@@ -298,9 +299,9 @@
       width: 26px;
       height: 26px;
       border-radius: 999px;
-      background: rgba(22,198,79,0.22);
-      border: 1px solid rgba(22,198,79,0.45);
-      color: #86EFAC;
+      background: #6b7240;
+      border: 1px solid #d8c9a8;
+      color: #f7f3e8;
       font-weight: 900;
       font-size: 13px;
       display: flex;
@@ -360,10 +361,10 @@
     }
     @media (min-width: 768px) { .testi-img { height: 195px; } }
 
-    /* BLOCO 7 · BÔNUS EXCLUSIVOS (3 CARDS) */
+    /* BLOCO 7 · BÔNUS EXCLUSIVOS (AREIA #d8c9a8) */
     .bonus-sec {
-      background: linear-gradient(180deg, var(--green-mid) 0%, var(--green-deep) 100%);
-      color: #FFFFFF;
+      background: #d8c9a8;
+      color: #1f3b2d;
     }
     .bonus-grid {
       display: grid;
@@ -372,20 +373,21 @@
     }
     @media (max-width: 820px) { .bonus-grid { grid-template-columns: 1fr; } }
     .bonus-card {
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.18);
+      background: #f7f3e8;
+      border: 1px solid rgba(31,59,45,0.16);
       border-radius: 22px;
       padding: 22px;
       text-align: center;
       position: relative;
       overflow: hidden;
+      box-shadow: 0 10px 24px rgba(31,59,45,0.08);
     }
     .bonus-tag {
       position: absolute;
       top: 0;
       right: 0;
-      background: var(--gold);
-      color: var(--green-dark);
+      background: #6b7240;
+      color: #f7f3e8;
       font-size: 10px;
       font-weight: 900;
       padding: 5px 12px;
@@ -399,12 +401,12 @@
       border-radius: 14px;
       margin: 0 auto 14px;
     }
-    .bonus-num { font-size: 11px; font-weight: 900; color: var(--gold); letter-spacing: 0.08em; }
-    .bonus-card h3 { font-size: 1.05rem; font-weight: 800; color: #FFFFFF; margin: 4px 0 8px; line-height: 1.25; }
-    .bonus-card p { font-size: 0.84rem; color: rgba(255,255,255,0.88); line-height: 1.45; margin-bottom: 12px; }
+    .bonus-num { font-size: 11px; font-weight: 900; color: #6b7240; letter-spacing: 0.08em; }
+    .bonus-card h3 { font-size: 1.05rem; font-weight: 800; color: #1f3b2d; margin: 4px 0 8px; line-height: 1.25; }
+    .bonus-card p { font-size: 0.84rem; color: #4b5d52; line-height: 1.45; margin-bottom: 12px; }
     .bonus-prices { display: flex; justify-content: center; align-items: center; gap: 8px; }
-    .bonus-old { font-size: 0.78rem; color: rgba(255,255,255,0.65); text-decoration: line-through; }
-    .bonus-free { font-size: 0.78rem; font-weight: 900; color: #86EFAC; background: rgba(22,198,79,0.2); border: 1px solid rgba(22,198,79,0.35); padding: 2px 10px; border-radius: 6px; }
+    .bonus-old { font-size: 0.78rem; color: #6b7240; text-decoration: line-through; }
+    .bonus-free { font-size: 0.78rem; font-weight: 900; color: #1f3b2d; background: rgba(107,114,64,0.18); border: 1px solid rgba(107,114,64,0.38); padding: 2px 10px; border-radius: 6px; }
     @media (max-width: 767px) {
       .bonus-card {
         display: flex;
@@ -446,15 +448,15 @@
       overflow: hidden;
     }
     .plan-card.featured {
-      background: linear-gradient(180deg, #1E6347 0%, #144733 100%);
-      border: 2px solid rgba(231,201,141,0.75);
+      background: linear-gradient(180deg, #2c4f3d 0%, #1f3b2d 100%);
+      border: 2px solid #d8c9a8;
       box-shadow: 0 20px 50px rgba(0,0,0,0.32), 0 0 0 4px rgba(231,201,141,0.16);
     }
     .plan-ribbon {
       position: absolute;
       top: 0;
       right: 0;
-      background: linear-gradient(90deg, #C6A36A, #F5E7CB);
+      background: #d8c9a8;
       color: #102D23;
       font-size: 10px;
       font-weight: 900;
@@ -470,7 +472,7 @@
     .plan-img img { height: 220px; width: auto; object-fit: contain; }
     .plan-list { list-style: none; display: flex; flex-direction: column; gap: 9px; margin-bottom: 20px; font-size: 0.86rem; }
     .plan-list li { display: flex; align-items: flex-start; gap: 9px; }
-    .ck-ok { color: #16C64F; font-weight: 900; flex-shrink: 0; }
+    .ck-ok { color: #d8c9a8; font-weight: 900; flex-shrink: 0; }
     .ck-no { color: #F87171; font-weight: 900; flex-shrink: 0; }
     .plan-no { color: rgba(255,255,255,0.5); text-decoration: line-through; }
     .plan-price-box {
@@ -511,7 +513,7 @@
 
     /* BLOCO 9 · GARANTIA (2 COLUNAS ESCURO) */
     .warranty-sec {
-      background: #123D2C;
+      background: #1f3b2d;
       color: #FFFFFF;
       border-top: 1px solid rgba(255,255,255,0.08);
     }
@@ -532,7 +534,7 @@
       width: 96px;
       height: 96px;
       border-radius: 999px;
-      background: linear-gradient(135deg, #C6A36A, #F5E7CB);
+      background: #d8c9a8;
       color: #102D23;
       border: 4px solid #FFFFFF;
       display: flex;
@@ -546,7 +548,7 @@
 
     /* BLOCO 10 · MOTIVOS / FECHAMENTO */
     .closing-sec {
-      background: #0F3425;
+      background: #2c4f3d;
       color: #FFFFFF;
       text-align: center;
       border-top: 1px solid rgba(255,255,255,0.08);
@@ -582,7 +584,7 @@
 
     /* BLOCO 12 · RODAPÉ */
     footer {
-      background: #0B271C;
+      background: #1f3b2d;
       color: rgba(255,255,255,0.72);
       padding: 36px 20px;
       text-align: center;
@@ -609,7 +611,7 @@
       max-width: 390px;
       max-height: 92vh;
       overflow-y: auto;
-      background: linear-gradient(180deg, #247353 0%, #1B5E43 100%);
+      background: linear-gradient(180deg, #2c4f3d 0%, #1f3b2d 100%);
       border: 2px solid #C6A36A;
       border-radius: 22px;
       padding: 20px 18px 18px;
@@ -850,10 +852,10 @@
   <section class="bonus-sec sec-pad">
     <div class="wrap">
       <div style="text-align:center;margin-bottom:10px;">
-        <span class="hero-pill" style="margin-bottom:0;">✨ PRESENTE DO PLANO COMPLETO</span>
+        <span class="hero-pill" style="margin-bottom:0;background:rgba(31,59,45,0.12);border-color:rgba(31,59,45,0.22);color:#1f3b2d;">✨ PRESENTE DO PLANO COMPLETO</span>
       </div>
-      <h2 class="sec-title" style="color:#FFFFFF;">Bônus Exclusivos <span class="gold">para Você</span></h2>
-      <p class="sec-sub" style="color:rgba(255,255,255,0.88);">Garantindo o Plano Completo hoje, você leva de presente:</p>
+      <h2 class="sec-title" style="color:#1f3b2d;">Bônus Exclusivos <span style="color:#6b7240;">para Você</span></h2>
+      <p class="sec-sub" style="color:#2c4f3d;">Garantindo o Plano Completo hoje, você leva de presente:</p>
 
       <div class="bonus-grid">
         <div class="bonus-card">
