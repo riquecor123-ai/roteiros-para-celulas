@@ -405,6 +405,25 @@
     .bonus-prices { display: flex; justify-content: center; align-items: center; gap: 8px; }
     .bonus-old { font-size: 0.78rem; color: rgba(255,255,255,0.65); text-decoration: line-through; }
     .bonus-free { font-size: 0.78rem; font-weight: 900; color: #86EFAC; background: rgba(22,198,79,0.2); border: 1px solid rgba(22,198,79,0.35); padding: 2px 10px; border-radius: 6px; }
+    @media (max-width: 767px) {
+      .bonus-card {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        text-align: left;
+        gap: 14px;
+        padding: 16px 14px;
+      }
+      .bonus-card img {
+        width: 100px;
+        height: 100px;
+        margin: 0;
+        flex-shrink: 0;
+      }
+      .bonus-card h3 { font-size: 0.96rem; margin: 2px 0 4px; }
+      .bonus-card p { font-size: 0.78rem; margin-bottom: 6px; line-height: 1.35; }
+      .bonus-prices { justify-content: flex-start; }
+    }
 
     /* BLOCO 8 · OFERTA / PREÇO */
     .offer-sec {
@@ -840,6 +859,7 @@
         <div class="bonus-card">
           <span class="bonus-tag">GRÁTIS</span>
           <img width="400" height="400" loading="lazy" decoding="async" src="assets/app-bonus-1.webp?v=2" alt="Planejador Anual do Líder de Célula" />
+          <div>
           <span class="bonus-num">⚡ BÔNUS 1</span>
           <h3>Planejador Anual do Líder de Célula</h3>
           <p>Organize temas, atividades e objetivos das 52 semanas do ano direto no app.</p>
@@ -848,9 +868,11 @@
             <span class="bonus-free">POR R$ 0,00</span>
           </div>
         </div>
+        </div>
         <div class="bonus-card">
           <span class="bonus-tag">GRÁTIS</span>
           <img width="400" height="400" loading="lazy" decoding="async" src="assets/app-bonus-2.webp?v=2" alt="+100 Palavras e Reflexões Bíblicas de 5 Minutos" />
+          <div>
           <span class="bonus-num">⚡ BÔNUS 2</span>
           <h3>+100 Palavras e Reflexões Bíblicas de 5 Minutos</h3>
           <p>Mensagens curtas prontas para aberturas, encerramentos e momentos de reflexão.</p>
@@ -859,9 +881,11 @@
             <span class="bonus-free">POR R$ 0,00</span>
           </div>
         </div>
+        </div>
         <div class="bonus-card">
           <span class="bonus-tag">GRÁTIS</span>
           <img width="400" height="400" loading="lazy" decoding="async" src="assets/app-bonus-3.webp?v=2" alt="+100 Mensagens Prontas para WhatsApp da Célula" />
+          <div>
           <span class="bonus-num">⚡ BÔNUS 3</span>
           <h3>+100 Mensagens Prontas para WhatsApp da Célula</h3>
           <p>Convites, lembretes, acolhimento, aniversários e encorajamento: é só escolher, copiar e enviar.</p>
@@ -869,6 +893,7 @@
             <span class="bonus-old">De R$ 19,90</span>
             <span class="bonus-free">POR R$ 0,00</span>
           </div>
+        </div>
         </div>
       </div>
     </div>
