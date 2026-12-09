@@ -323,18 +323,24 @@
     }
     @media (min-width: 768px) { .themes-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; } }
     .theme-card {
-      border-radius: 16px;
+      border-radius: 18px;
       overflow: hidden;
       background: #FFFFFF;
-      border: 1px solid rgba(23,37,30,0.08);
-      box-shadow: 0 6px 18px rgba(0,0,0,0.07);
-      transition: transform 0.2s ease;
+      border: 1px solid rgba(31,59,45,0.12);
+      box-shadow: 0 8px 22px rgba(31,59,45,0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
     }
-    .theme-card:hover { transform: translateY(-2px); }
-    .theme-card-body { padding: 12px 14px 14px; text-align: left; }
-    .theme-card-title { font-size: 0.94rem; font-weight: 800; color: #1f3b2d; line-height: 1.25; margin-bottom: 4px; }
-    .theme-card-desc { font-size: 0.78rem; color: #4b5d52; line-height: 1.4; margin-bottom: 8px; }
-    .theme-card-meta { font-size: 0.74rem; font-weight: 700; color: #6b7240; }
+    .theme-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(31,59,45,0.13); }
+    .theme-card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-bottom: 4px solid #6b7240; }
+    .theme-card-body { padding: 14px 14px 14px; text-align: left; display: flex; flex-direction: column; flex: 1; }
+    .theme-card-eyebrow { font-size: 10px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #6b7240; margin-bottom: 2px; }
+    .theme-card-title { font-size: 0.95rem; font-weight: 800; color: #1f3b2d; line-height: 1.25; margin-bottom: 6px; }
+    .theme-card-desc { font-size: 0.77rem; color: #4b5d52; line-height: 1.42; margin-bottom: 12px; }
+    .theme-card-meta { margin-top: auto; padding-top: 9px; border-top: 1px solid rgba(31,59,45,0.09); font-size: 0.75rem; font-weight: 700; color: #1f3b2d; display: flex; align-items: center; justify-content: space-between; }
+    .theme-card-meta span:last-child { color: #6b7240; font-weight: 900; }
     .modules-list {
       background: var(--cream);
       border: 1px solid rgba(27,94,67,0.12);
@@ -815,49 +821,55 @@
         <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-01.webp" alt="Roteiro 01 — Parque e Natureza" />
           <div class="theme-card-body">
-            <div class="theme-card-title">01. Parque e Natureza</div>
-            <div class="theme-card-desc">Árvores, caminhos, bancos e áreas verdes em diferentes composições.</div>
-            <div class="theme-card-meta">6 Cards Visuais →</div>
+            <div class="theme-card-eyebrow">Roteiro 01</div>
+            <div class="theme-card-title">Parque e Natureza</div>
+            <div class="theme-card-desc">Árvores, caminhos, bancos e áreas verdes em composições variadas.</div>
+            <div class="theme-card-meta"><span>6 Cards Visuais</span><span>→</span></div>
           </div>
         </div>
         <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-02.webp" alt="Roteiro 02 — Ensaio Urbano" />
           <div class="theme-card-body">
-            <div class="theme-card-title">02. Ensaio Urbano</div>
+            <div class="theme-card-eyebrow">Roteiro 02</div>
+            <div class="theme-card-title">Ensaio Urbano</div>
             <div class="theme-card-desc">Paredes, texturas, arquitetura e linhas da cidade.</div>
-            <div class="theme-card-meta">6 Cards Visuais →</div>
+            <div class="theme-card-meta"><span>6 Cards Visuais</span><span>→</span></div>
           </div>
         </div>
         <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-03.webp" alt="Roteiro 03 — Final de Tarde" />
           <div class="theme-card-body">
-            <div class="theme-card-title">03. Final de Tarde</div>
+            <div class="theme-card-eyebrow">Roteiro 03</div>
+            <div class="theme-card-title">Final de Tarde</div>
             <div class="theme-card-desc">Luz suave, iluminação lateral e contraluz dourado.</div>
-            <div class="theme-card-meta">6 Cards Visuais →</div>
+            <div class="theme-card-meta"><span>6 Cards Visuais</span><span>→</span></div>
           </div>
         </div>
         <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-04.webp" alt="Roteiro 04 — Cliente Tímido" />
           <div class="theme-card-body">
-            <div class="theme-card-title">04. Cliente Tímido</div>
-            <div class="theme-card-desc">Sequência gradual para pessoas com pouca experiência diante da câmera.</div>
-            <div class="theme-card-meta">6 Cards Visuais →</div>
+            <div class="theme-card-eyebrow">Roteiro 04</div>
+            <div class="theme-card-title">Cliente Tímido</div>
+            <div class="theme-card-desc">Sequência gradual para pessoas com pouca experiência na câmera.</div>
+            <div class="theme-card-meta"><span>6 Cards Visuais</span><span>→</span></div>
           </div>
         </div>
         <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-05.webp" alt="Roteiro 05 — Um Único Cenário" />
           <div class="theme-card-body">
-            <div class="theme-card-title">05. Um Único Cenário</div>
+            <div class="theme-card-eyebrow">Roteiro 05</div>
+            <div class="theme-card-title">Um Único Cenário</div>
             <div class="theme-card-desc">Varie poses, ângulos e enquadramentos no mesmo local.</div>
-            <div class="theme-card-meta">6 Cards Visuais →</div>
+            <div class="theme-card-meta"><span>6 Cards Visuais</span><span>→</span></div>
           </div>
         </div>
         <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-06.webp" alt="Roteiro 06 — Miniensaio" />
           <div class="theme-card-body">
-            <div class="theme-card-title">06. Miniensaio</div>
+            <div class="theme-card-eyebrow">Roteiro 06</div>
+            <div class="theme-card-title">Miniensaio</div>
             <div class="theme-card-desc">Sequência objetiva para aproveitar sessões com pouco tempo.</div>
-            <div class="theme-card-meta">6 Cards Visuais →</div>
+            <div class="theme-card-meta"><span>6 Cards Visuais</span><span>→</span></div>
           </div>
         </div>
       </div>
