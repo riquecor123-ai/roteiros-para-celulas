@@ -332,37 +332,36 @@
     .themes-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
-      margin-bottom: 28px;
+      gap: 12px;
+      margin-bottom: 18px;
     }
-    @media (min-width: 768px) { .themes-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; } }
+    @media (min-width: 768px) { .themes-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
     .theme-card {
-      border-radius: 18px;
+      border-radius: 16px;
       overflow: hidden;
       background: #FFFFFF;
       border: 1px solid rgba(31,59,45,0.12);
-      box-shadow: 0 8px 22px rgba(31,59,45,0.08);
+      box-shadow: 0 6px 18px rgba(31,59,45,0.07);
       transition: transform 0.2s ease, box-shadow 0.2s ease;
       display: flex;
       flex-direction: column;
       height: 100%;
     }
-    .theme-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(31,59,45,0.13); }
-    .theme-card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-bottom: 4px solid #C86A4B; }
-    .theme-card-body { padding: 14px 14px 14px; text-align: left; display: flex; flex-direction: column; flex: 1; }
-    .theme-card-eyebrow { font-size: 10px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #C86A4B; margin-bottom: 2px; }
-    .theme-card-title { font-size: 0.95rem; font-weight: 800; color: #1B2838; line-height: 1.25; margin-bottom: 6px; }
-    .theme-card-desc { font-size: 0.77rem; color: #4b5d52; line-height: 1.42; margin-bottom: 12px; }
-    .theme-card-meta { margin-top: auto; padding-top: 9px; border-top: 1px solid rgba(31,59,45,0.09); font-size: 0.75rem; font-weight: 700; color: #1B2838; display: flex; align-items: center; justify-content: space-between; }
-    .theme-card-meta span:last-child { color: #C86A4B; font-weight: 900; }
+    .theme-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(31,59,45,0.12); }
+    .theme-card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-bottom: 3px solid #C86A4B; }
+    .theme-card-body { padding: 10px 12px 12px; text-align: left; display: flex; flex-direction: column; flex: 1; }
+    .theme-card-eyebrow { font-size: 10px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #C86A4B; margin-bottom: 3px; display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+    .theme-card-count { color: #265E73; background: #EFF5F7; padding: 1px 7px; border-radius: 999px; font-size: 9.5px; font-weight: 800; letter-spacing: 0.02em; text-transform: none; }
+    .theme-card-title { font-size: 0.9rem; font-weight: 800; color: #1B2838; line-height: 1.2; margin-bottom: 4px; }
+    .theme-card-desc { font-size: 0.74rem; color: #4b5d52; line-height: 1.38; margin-bottom: 0; }
     .modules-list {
       background: var(--cream);
       border: 1px solid rgba(27,94,67,0.12);
-      border-radius: 18px;
-      padding: 20px 24px;
+      border-radius: 16px;
+      padding: 14px 18px;
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px 24px;
+      gap: 8px 18px;
     }
     @media (max-width: 720px) { .modules-list { grid-template-columns: 1fr; padding: 16px; } }
     .mod-row {
@@ -847,60 +846,54 @@
         <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-01.webp?v=4" alt="Módulo 01 — Fundamentos da Parasitologia" />
           <div class="theme-card-body">
-            <div class="theme-card-eyebrow">Módulo 01</div>
+            <div class="theme-card-eyebrow"><span>Módulo 01</span><span class="theme-card-count">6 cards</span></div>
             <div class="theme-card-title">Fundamentos da Parasitologia</div>
-            <div class="theme-card-desc">Relações parasito-hospedeiro, ciclos biológicos, transmissão, diagnóstico e Saúde Única.</div>
-            <div class="theme-card-meta"><span>6 Cards Visuais</span><span></span></div>
+            <div class="theme-card-desc">Parasito-hospedeiro, ciclos, transmissão, diagnóstico e Saúde Única.</div>
           </div>
         </div>
         <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-02.webp?v=4" alt="Módulo 02 — Nematódeos" />
           <div class="theme-card-body">
-            <div class="theme-card-eyebrow">Módulo 02</div>
+            <div class="theme-card-eyebrow"><span>Módulo 02</span><span class="theme-card-count">18 cards</span></div>
             <div class="theme-card-title">Nematódeos</div>
-            <div class="theme-card-desc">Principais vermes cilíndricos veterinários, hospedeiros, transmissão e relevância clínica.</div>
-            <div class="theme-card-meta"><span>18 Cards Visuais</span><span></span></div>
+            <div class="theme-card-desc">Vermes cilíndricos veterinários, hospedeiros, transmissão e clínica.</div>
           </div>
         </div>
         <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-03.webp?v=4" alt="Módulo 03 — Cestódeos" />
           <div class="theme-card-body">
-            <div class="theme-card-eyebrow">Módulo 03</div>
+            <div class="theme-card-eyebrow"><span>Módulo 03</span><span class="theme-card-count">6 cards</span></div>
             <div class="theme-card-title">Cestódeos</div>
-            <div class="theme-card-desc">Tênias, hospedeiros intermediários, formas larvais e ciclos biológicos essenciais.</div>
-            <div class="theme-card-meta"><span>6 Cards Visuais</span><span></span></div>
+            <div class="theme-card-desc">Tênias, hospedeiros intermediários, formas larvais e ciclos.</div>
           </div>
         </div>
         <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-04.webp?v=4" alt="Módulo 04 — Trematódeos" />
           <div class="theme-card-body">
-            <div class="theme-card-eyebrow">Módulo 04</div>
+            <div class="theme-card-eyebrow"><span>Módulo 04</span><span class="theme-card-count">6 cards</span></div>
             <div class="theme-card-title">Trematódeos</div>
-            <div class="theme-card-desc">Principais trematódeos, morfologia, ciclos biológicos e importância veterinária.</div>
-            <div class="theme-card-meta"><span>6 Cards Visuais</span><span></span></div>
+            <div class="theme-card-desc">Principais trematódeos, morfologia, ciclos e relevância clínica.</div>
           </div>
         </div>
         <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-05.webp?v=4" alt="Módulo 05 — Protozoários" />
           <div class="theme-card-body">
-            <div class="theme-card-eyebrow">Módulo 05</div>
+            <div class="theme-card-eyebrow"><span>Módulo 05</span><span class="theme-card-count">12 cards</span></div>
             <div class="theme-card-title">Protozoários</div>
-            <div class="theme-card-desc">Principais protozoários veterinários, formas evolutivas, transmissão e diferenciação.</div>
-            <div class="theme-card-meta"><span>12 Cards Visuais</span><span></span></div>
+            <div class="theme-card-desc">Formas evolutivas, transmissão e diferenciação dos protozoários.</div>
           </div>
         </div>
         <div class="theme-card">
           <img width="420" height="280" loading="lazy" decoding="async" src="assets/ensaio-rot-06.webp?v=4" alt="Módulo 06 — Artrópodes e Ectoparasitas" />
           <div class="theme-card-body">
-            <div class="theme-card-eyebrow">Módulo 06</div>
+            <div class="theme-card-eyebrow"><span>Módulo 06</span><span class="theme-card-count">12 cards</span></div>
             <div class="theme-card-title">Artrópodes e Ectoparasitas</div>
-            <div class="theme-card-desc">Carrapatos, pulgas, ácaros, moscas e ectoparasitas relevantes na Medicina Veterinária.</div>
-            <div class="theme-card-meta"><span>12 Cards Visuais</span><span></span></div>
+            <div class="theme-card-desc">Carrapatos, pulgas, ácaros, moscas e ectoparasitas veterinários.</div>
           </div>
         </div>
       </div>
 
-      <div class="modules-list" style="padding:18px 20px;">
+      <div class="modules-list" style="padding:14px 18px;">
         <div style="grid-column:1 / -1;font-size:0.82rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#C86A4B;padding-bottom:6px;border-bottom:1px solid rgba(27,40,56,0.12);">Em cada card você encontra</div>
         <div class="mod-row" style="display:flex;gap:8px;align-items:flex-start;"><span style="color:#C86A4B;font-weight:900;">✓</span><span><strong>Ilustrações científicas</strong> com morfologia e diferenciação visual.</span></div>
         <div class="mod-row" style="display:flex;gap:8px;align-items:flex-start;"><span style="color:#C86A4B;font-weight:900;">✓</span><span><strong>Hospedeiros, ciclos e transmissão</strong> + clínica e diagnóstico.</span></div>
