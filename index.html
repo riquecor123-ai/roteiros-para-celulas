@@ -226,40 +226,44 @@
     }
     .carousel-stack { display: flex; flex-direction: column; gap: 18px; }
 
-    /* BLOCO 3 · PARA QUEM É (4 CARDS COLORIDOS) */
+    /* BLOCO 3 · PARA QUEM É (2x2 HORIZONTAL COMPACTO) */
     .audience-sec { background: #EFF5F7; }
     .audience-grid {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      max-width: 880px;
+      margin: 0 auto;
     }
-    @media (max-width: 860px) { .audience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 480px) { .audience-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 680px) { .audience-grid { grid-template-columns: 1fr; } }
     .audience-card {
       background: #FFFFFF;
       border: 1px solid rgba(27,40,56,0.08);
-      border-top: 4px solid #265E73;
-      border-radius: 18px;
-      padding: 22px 18px;
-      text-align: center;
-      box-shadow: 0 8px 22px rgba(27,40,56,0.06);
+      border-left: 4px solid #265E73;
+      border-radius: 16px;
+      padding: 16px 18px;
+      text-align: left;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      box-shadow: 0 6px 18px rgba(27,40,56,0.06);
     }
-    .audience-card:nth-child(1) { border-top-color: #265E73; }
+    .audience-card:nth-child(1) { border-left-color: #265E73; }
     .audience-card:nth-child(1) .audience-icon { background: rgba(38,94,115,0.14); color: #265E73; }
-    .audience-card:nth-child(2) { border-top-color: #C86A4B; }
+    .audience-card:nth-child(2) { border-left-color: #C86A4B; }
     .audience-card:nth-child(2) .audience-icon { background: rgba(200,106,75,0.15); color: #C86A4B; }
-    .audience-card:nth-child(3) { border-top-color: #2D7A5E; }
+    .audience-card:nth-child(3) { border-left-color: #2D7A5E; }
     .audience-card:nth-child(3) .audience-icon { background: rgba(45,122,94,0.14); color: #2D7A5E; }
-    .audience-card:nth-child(4) { border-top-color: #6B5B95; }
+    .audience-card:nth-child(4) { border-left-color: #6B5B95; }
     .audience-card:nth-child(4) .audience-icon { background: rgba(107,91,149,0.14); color: #6B5B95; }
     .audience-icon {
-      width: 50px;
-      height: 50px;
-      border-radius: 14px;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 12px;
+      flex-shrink: 0;
     }
     .audience-card h3 {
       font-size: 0.98rem;
@@ -748,23 +752,31 @@
       <div class="audience-grid">
         <div class="audience-card">
           <div class="audience-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-          <h3>Estudantes cursando Parasitologia</h3>
+          <div>
+            <h3>Estudantes cursando Parasitologia</h3>
           <p>Que precisam compreender os principais parasitas, suas características e seus ciclos biológicos sem se perder em materiais extensos.</p>
+          </div>
         </div>
         <div class="audience-card">
           <div class="audience-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></div>
-          <h3>Estudantes se preparando para provas</h3>
+          <div>
+            <h3>Estudantes se preparando para provas</h3>
           <p>Que desejam revisar os conteúdos essenciais de maneira objetiva, visual e organizada.</p>
+          </div>
         </div>
         <div class="audience-card">
           <div class="audience-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
-          <h3>Estudantes com dificuldade de memorização</h3>
+          <div>
+            <h3>Estudantes com dificuldade de memorização</h3>
           <p>Que confundem nomes científicos, formas de transmissão, hospedeiros e características morfológicas.</p>
+          </div>
         </div>
         <div class="audience-card">
           <div class="audience-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div>
-          <h3>Estudantes com pouco tempo para estudar</h3>
+          <div>
+            <h3>Estudantes com pouco tempo para estudar</h3>
           <p>Que precisam aproveitar pequenos momentos do dia para revisar os conteúdos da graduação.</p>
+          </div>
         </div>
       </div>
       <div style="text-align:center;margin-top:32px;">
