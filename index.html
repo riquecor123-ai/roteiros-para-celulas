@@ -459,11 +459,12 @@
     }
     .plans-grid {
       display: grid;
-      grid-template-columns: 0.92fr 1.08fr;
+      grid-template-columns: 1fr;
+      max-width: 520px;
+      margin: 0 auto;
       gap: 28px;
       align-items: start;
     }
-    @media (max-width: 860px) { .plans-grid { grid-template-columns: 1fr; } }
     .plan-card {
       background: rgba(255,255,255,0.06);
       border: 1px solid rgba(255,255,255,0.16);
@@ -927,45 +928,45 @@
   <section class="bonus-sec sec-pad">
     <div class="wrap">
       <div style="text-align:center;margin-bottom:10px;">
-        <span class="hero-pill" style="margin-bottom:0;background:rgba(31,59,45,0.12);border-color:rgba(31,59,45,0.22);color:#1B2838;">✨ PRESENTE DO PLANO COMPLETO</span>
+        <span class="hero-pill" style="margin-bottom:0;background:rgba(31,59,45,0.12);border-color:rgba(31,59,45,0.22);color:#1B2838;">✨ PRESENTES EXCLUSIVOS INCLUSOS</span>
       </div>
       <h2 class="sec-title" style="color:#1B2838;">3 Bônus Exclusivos <span style="color:#C86A4B;">para Complementar Seus Estudos</span></h2>
-      <p class="sec-sub" style="color:#265E73;">Escolhendo o Plano Completo, você recebe três ferramentas adicionais para organizar, praticar e reforçar sua revisão:</p>
+      <p class="sec-sub" style="color:#265E73;">Além dos +60 Cards Visuais, você recebe três ferramentas adicionais para organizar, praticar e reforçar sua revisão:</p>
 
       <div class="bonus-grid">
         <div class="bonus-card">
           <span class="bonus-tag">GRÁTIS</span>
-          <img width="400" height="400" loading="lazy" decoding="async" src="assets/app-bonus-1.webp?v=4" alt="Planejador Anual do Líder de Célula" />
+          <img width="400" height="400" loading="lazy" decoding="async" src="assets/app-bonus-1.webp?v=4" alt="Atlas Comparativo de Ovos e Parasitas" />
           <div>
           <span class="bonus-num">⚡ BÔNUS 1</span>
           <h3>Atlas Comparativo de Ovos e Parasitas</h3>
           <p>Material visual para comparar características morfológicas e diferenciar estruturas semelhantes.</p>
           <div class="bonus-prices">
-            <span class="bonus-free">INCLUSO NO PLANO COMPLETO</span>
+            <span class="bonus-free">INCLUSO GRATUITAMENTE</span>
           </div>
         </div>
         </div>
         <div class="bonus-card">
           <span class="bonus-tag">GRÁTIS</span>
-          <img width="400" height="400" loading="lazy" decoding="async" src="assets/app-bonus-2.webp?v=4" alt="+100 Palavras e Reflexões Bíblicas de 5 Minutos" />
+          <img width="400" height="400" loading="lazy" decoding="async" src="assets/app-bonus-2.webp?v=4" alt="100 Questões de Parasitologia Veterinária" />
           <div>
           <span class="bonus-num">⚡ BÔNUS 2</span>
           <h3>100 Questões de Parasitologia Veterinária</h3>
           <p>Questões de revisão com gabarito comentado para testar seus conhecimentos e identificar conteúdos que precisam de reforço.</p>
           <div class="bonus-prices">
-            <span class="bonus-free">INCLUSO NO PLANO COMPLETO</span>
+            <span class="bonus-free">INCLUSO GRATUITAMENTE</span>
           </div>
         </div>
         </div>
         <div class="bonus-card">
           <span class="bonus-tag">GRÁTIS</span>
-          <img width="400" height="400" loading="lazy" decoding="async" src="assets/app-bonus-3.webp?v=4" alt="+100 Mensagens Prontas para WhatsApp da Célula" />
+          <img width="400" height="400" loading="lazy" decoding="async" src="assets/app-bonus-3.webp?v=4" alt="Planner de Revisão Pré-Prova" />
           <div>
           <span class="bonus-num">⚡ BÔNUS 3</span>
           <h3>Planner de Revisão Pré-Prova</h3>
           <p>Organize suas sessões de estudo, acompanhe os conteúdos revisados e planeje sua preparação para as avaliações.</p>
           <div class="bonus-prices">
-            <span class="bonus-free">INCLUSO NO PLANO COMPLETO</span>
+            <span class="bonus-free">INCLUSO GRATUITAMENTE</span>
           </div>
         </div>
         </div>
@@ -976,49 +977,22 @@
   <!-- ==================== BLOCO 8 · OFERTA / PREÇO ==================== -->
   <section id="ofertas" class="offer-sec sec-pad">
     <div class="wrap">
-      <h2 class="sec-title" style="color:#FFFFFF;">Escolha o melhor plano para você</h2>
-      <p class="sec-sub" style="color:rgba(255,255,255,0.85);">Tenha seus principais conteúdos de Parasitologia Veterinária sempre à mão.</p>
+      <h2 class="sec-title" style="color:#FFFFFF;">Garanta Agora Seus ParasitoCards</h2>
+      <p class="sec-sub" style="color:rgba(255,255,255,0.85);">Tenha os principais conteúdos de Parasitologia Veterinária sempre à mão — com os 3 bônus inclusos.</p>
 
       <div class="plans-grid">
-        <!-- Plano Básico -->
-        <div class="plan-card">
-          <span class="hero-pill" style="font-size:10px;padding:4px 12px;margin-bottom:10px;">PLANO BÁSICO</span>
-          <h3 style="font-size:1.35rem;font-weight:900;color:#FFFFFF;">ParasitoCards Vet Visual</h3>
-          <div class="plan-img">
-            <img width="259" height="520" loading="lazy" decoding="async" src="assets/app-capa-basico.webp?v=3" alt="Plano Básico — Acervo do Líder" />
-          </div>
-          <ul class="plan-list">
-            <li><span class="ck-ok">✓</span><span>+60 Cards Visuais de Parasitologia Veterinária</span></li>
-            <li><span class="ck-ok">✓</span><span>6 módulos temáticos</span></li>
-            <li><span class="ck-ok">✓</span><span>Ilustrações científicas e resumos essenciais</span></li>
-            <li><span class="ck-ok">✓</span><span>Pontos-chave de memorização</span></li>
-            <li><span class="ck-ok">✓</span><span>PDF pronto para imprimir e recortar</span></li>
-            <li><span class="ck-ok">✓</span><span>Consulta pelo celular após baixar</span></li>
-            <li><span class="ck-no">✗</span><span class="plan-no">Atlas Comparativo de Ovos e Parasitas</span></li>
-            <li><span class="ck-no">✗</span><span class="plan-no">100 Questões de Parasitologia Veterinária</span></li>
-            <li><span class="ck-no">✗</span><span class="plan-no">Planner de Revisão Pré-Prova</span></li>
-          </ul>
-          <div class="plan-price-box">
-            <div style="font-size:11px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:rgba(255,255,255,0.75);margin-bottom:4px;">Por apenas</div>
-            <div class="plan-price">R$ 17<small>,90</small></div>
-            <div style="font-size:12px;color:rgba(255,255,255,0.75);margin-top:4px;">(pagamento único)</div>
-          </div>
-          <a id="comprar-basico-btn" href="#checkout-basico" class="btn-basic">COMPRAR PLANO BÁSICO →</a>
-          <div class="trust-row"><span>🔒 Compra segura</span><span>⚡ Acesso imediato</span></div>
-        </div>
-
-        <!-- Plano Completo -->
+        <!-- Oferta Única -->
         <div class="plan-card featured">
-          <div class="plan-ribbon">✨ RECOMENDADO</div>
+          <div class="plan-ribbon">✨ ACESSO COMPLETO</div>
           <div style="text-align:center;margin-top:14px;">
-            <h3 style="font-size:1.65rem;font-weight:900;color:#FFFFFF;">Plano Completo</h3>
+            <h3 style="font-size:1.65rem;font-weight:900;color:#FFFFFF;">ParasitoCards Vet Visual</h3>
             <span class="hero-pill" style="margin:8px 0 0;font-size:11px;">+60 CARDS VISUAIS + 3 BÔNUS</span>
           </div>
           <div class="plan-img">
-            <img width="460" height="464" loading="lazy" decoding="async" src="assets/app-combo-completo.webp?v=7" alt="Plano Completo — +365 atividades + 3 bônus" />
+            <img width="460" height="464" loading="lazy" decoding="async" src="assets/app-combo-completo.webp?v=7" alt="ParasitoCards Vet Visual — +60 Cards Visuais + 3 Bônus" />
           </div>
           <ul class="plan-list">
-            <li><span class="ck-ok">✓</span><span><strong>Todos os recursos do Plano Básico</strong> (+60 cards científicos ilustrados)</span></li>
+            <li><span class="ck-ok">✓</span><span><strong>+60 cards científicos ilustrados</strong> com morfologia, ciclos e pontos-chave</span></li>
             <li><span class="ck-ok">✓</span><span><strong>6 módulos temáticos</strong> — digital, imprimível e recortável</span></li>
             <li><span class="ck-ok">✓</span><span><strong>Consulta offline</strong> pelo celular após baixar</span></li>
             <li><span class="ck-ok">🎁</span><span><strong>Bônus 1:</strong> Atlas Comparativo de Ovos e Parasitas <em>(Incluso)</em></span></li>
@@ -1094,30 +1068,6 @@
     </div>
   </footer>
 
-  <!-- ==================== POPUP DE DESCONTO · PLANO COMPLETO R$ 17,90 ==================== -->
-  <div id="upsell-modal" class="upsell-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
-    <div class="upsell-box">
-      <button type="button" id="upsell-close-btn" class="upsell-close" aria-label="Fechar oferta">✕</button>
-      <span style="display:inline-block;background:#E7C98D;color:#102D23;font-weight:900;font-size:10px;padding:4px 12px;border-radius:999px;margin-bottom:10px;letter-spacing:0.06em;">⚡ DESCONTO EXCLUSIVO LIBERADO</span>
-      <h3 style="font-size:1.18rem;font-weight:900;line-height:1.2;margin-bottom:6px;">Espere! Leve o <span class="gold">Plano Completo</span> com desconto especial</h3>
-      <p style="font-size:0.8rem;color:#DCEFE1;line-height:1.45;">Por apenas <strong>R$ 5,00 a mais</strong> que o Básico, você desbloqueia todos os 3 bônus exclusivos do ParasitoCards!</p>
-      <ul class="upsell-list">
-        <li><span class="ck-ok">✓</span> +60 Cards Visuais de Parasitologia (6 módulos)</li>
-        <li><span class="ck-ok">✓</span> Bônus 1: Atlas Comparativo de Ovos e Parasitas</li>
-        <li><span class="ck-ok">✓</span> Bônus 2: 100 Questões de Parasitologia Veterinária</li>
-        <li><span class="ck-ok">✓</span> Bônus 3: Planner de Revisão Pré-Prova</li>
-      </ul>
-      <div style="margin-bottom:14px;">
-        <span style="font-size:0.82rem;color:rgba(255,255,255,0.6);text-decoration:line-through;margin-right:6px;">De R$ 27,90</span>
-        <span style="background:rgba(198,163,106,0.22);color:#E7C98D;font-size:10px;font-weight:900;padding:2px 8px;border-radius:6px;">R$ 5,00 OFF</span>
-        <div style="font-size:2.25rem;font-weight:900;line-height:1.05;margin-top:4px;">R$ 22<small style="font-size:1.35rem;">,90</small></div>
-        <div style="font-size:0.74rem;color:#F5E7CB;">(pagamento único · acesso imediato)</div>
-      </div>
-      <a id="comprar-upsell-1790-btn" href="#checkout-completo-1790" class="cta-btn" style="padding:12px 16px;font-size:0.88rem;max-width:none;">QUERO O PLANO COMPLETO POR R$ 22,90 →</a>
-      <a id="continuar-basico-btn" href="#checkout-basico" style="display:inline-block;margin-top:10px;font-size:0.76rem;color:rgba(255,255,255,0.72);text-decoration:underline;">Não, obrigado. Quero continuar apenas com o Plano Básico por R$ 17,90</a>
-    </div>
-  </div>
-
   <!-- ==================== NOTIFICAÇÃO DE COMPRA ==================== -->
   <div id="sale-toast" class="sale-toast" aria-live="polite" aria-atomic="true">
     <div class="sale-toast-icon" aria-hidden="true">
@@ -1125,7 +1075,7 @@
     </div>
     <div>
       <div id="sale-toast-name" class="sale-toast-name">Mariana Alves</div>
-      <div class="sale-toast-text">adquiriu o <span id="sale-toast-plan" class="sale-toast-plan">Plano Completo</span></div>
+      <div class="sale-toast-text">adquiriu o <span id="sale-toast-plan" class="sale-toast-plan">ParasitoCards</span></div>
     </div>
   </div>
 
@@ -1135,15 +1085,13 @@
       if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
     }
 
-
-
     // FAQ
     const faqs = [
       { q: "Como recebo o material?", a: "O produto é exclusivamente digital, em formato PDF. Você recebe as instruções de acesso no e-mail logo após a confirmação do pagamento." },
       { q: "Preciso imprimir ou posso usar no celular sem internet?", a: "A impressão é opcional. Você pode consultar pelo celular, tablet ou computador — e depois de baixar o PDF, acessa tudo offline." },
       { q: "Como funciona a impressão dos +60 cards?", a: "Os +60 cards estão distribuídos em 6 módulos temáticos em folhas A4 (6 cards por página), com bordas arredondadas e guias de recorte." },
-      { q: "É mensalidade ou pagamento único?", a: "Pagamento único, sem mensalidade: Plano Básico por R$ 17,90 ou Plano Completo por R$ 27,90." },
-      { q: "Os bônus estão disponíveis em qualquer plano?", a: "Não. Os 3 bônus (Atlas Comparativo, 100 Questões Comentadas e Planner de Revisão) são exclusivos do Plano Completo." }
+      { q: "É mensalidade ou pagamento único?", a: "Pagamento único de R$ 27,90, sem mensalidades ou cobranças recorrentes." },
+      { q: "Os 3 bônus estão inclusos na compra?", a: "Sim! Ao adquirir o ParasitoCards, você recebe os +60 Cards Visuais e os 3 bônus (Atlas Comparativo, 100 Questões Comentadas e Planner de Revisão) sem custo adicional." }
     ];
     let openFaq = null;
     function renderFaq() {
@@ -1162,36 +1110,21 @@
     function toggleFaq(i) { openFaq = openFaq === i ? null : i; renderFaq(); }
     renderFaq();
 
-    // Upsell modal
-    (function () {
-      const basicBtn = document.getElementById("comprar-basico-btn");
-      const modal = document.getElementById("upsell-modal");
-      const closeBtn = document.getElementById("upsell-close-btn");
-      const open = e => { if (e) e.preventDefault(); modal.classList.add("is-open"); modal.setAttribute("aria-hidden","false"); document.body.style.overflow = "hidden"; };
-      const close = () => { modal.classList.remove("is-open"); modal.setAttribute("aria-hidden","true"); document.body.style.overflow = ""; };
-      if (basicBtn) basicBtn.addEventListener("click", open);
-      if (closeBtn) closeBtn.addEventListener("click", close);
-      if (modal) modal.addEventListener("click", e => { if (e.target === modal) close(); });
-      document.addEventListener("keydown", e => { if (e.key === "Escape" && modal.classList.contains("is-open")) close(); });
-    })();
-
     // Notificação de compra
     (function () {
       const buyers = [
-        { name: "Mariana Alves", plan: "Plano Completo" },
-        { name: "Lucas Ferreira", plan: "Plano Completo" },
-        { name: "Camila Souza", plan: "Plano Completo" },
-        { name: "Rafael Oliveira", plan: "Plano Básico" },
-        { name: "Juliana Santos", plan: "Plano Completo" },
-        { name: "Gabriel Costa", plan: "Plano Completo" }
+        { name: "Mariana Alves", plan: "ParasitoCards" },
+        { name: "Lucas Ferreira", plan: "ParasitoCards" },
+        { name: "Camila Souza", plan: "ParasitoCards" },
+        { name: "Rafael Oliveira", plan: "ParasitoCards" },
+        { name: "Juliana Santos", plan: "ParasitoCards" },
+        { name: "Gabriel Costa", plan: "ParasitoCards" }
       ];
       const toast = document.getElementById("sale-toast");
       const nameEl = document.getElementById("sale-toast-name");
       const planEl = document.getElementById("sale-toast-plan");
       let idx = 0;
       function showNext() {
-        const modal = document.getElementById("upsell-modal");
-        if (modal && modal.classList.contains("is-open")) { setTimeout(showNext, 8000); return; }
         const b = buyers[idx++ % buyers.length];
         nameEl.textContent = b.name;
         planEl.textContent = b.plan;
