@@ -226,8 +226,8 @@
     }
     .carousel-stack { display: flex; flex-direction: column; gap: 18px; }
 
-    /* BLOCO 3 · PARA QUEM É (4 CARDS) */
-    .audience-sec { background: #FFFFFF; }
+    /* BLOCO 3 · PARA QUEM É (4 CARDS COLORIDOS) */
+    .audience-sec { background: #EFF5F7; }
     .audience-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -236,18 +236,26 @@
     @media (max-width: 860px) { .audience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 480px) { .audience-grid { grid-template-columns: 1fr; } }
     .audience-card {
-      background: var(--cream);
-      border: 1px solid rgba(27,94,67,0.12);
+      background: #FFFFFF;
+      border: 1px solid rgba(27,40,56,0.08);
+      border-top: 4px solid #265E73;
       border-radius: 18px;
       padding: 22px 18px;
       text-align: center;
+      box-shadow: 0 8px 22px rgba(27,40,56,0.06);
     }
+    .audience-card:nth-child(1) { border-top-color: #265E73; }
+    .audience-card:nth-child(1) .audience-icon { background: rgba(38,94,115,0.14); color: #265E73; }
+    .audience-card:nth-child(2) { border-top-color: #C86A4B; }
+    .audience-card:nth-child(2) .audience-icon { background: rgba(200,106,75,0.15); color: #C86A4B; }
+    .audience-card:nth-child(3) { border-top-color: #2D7A5E; }
+    .audience-card:nth-child(3) .audience-icon { background: rgba(45,122,94,0.14); color: #2D7A5E; }
+    .audience-card:nth-child(4) { border-top-color: #6B5B95; }
+    .audience-card:nth-child(4) .audience-icon { background: rgba(107,91,149,0.14); color: #6B5B95; }
     .audience-icon {
-      width: 48px;
-      height: 48px;
+      width: 50px;
+      height: 50px;
       border-radius: 14px;
-      background: rgba(27,94,67,0.1);
-      color: var(--green-deep);
       display: inline-flex;
       align-items: center;
       justify-content: center;
